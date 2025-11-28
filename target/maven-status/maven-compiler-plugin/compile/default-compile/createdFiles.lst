@@ -1,0 +1,5 @@
+com/example/rediscrud/repository/ProductRepository.class
+com/example/rediscrud/entity/Product.class
+com/example/rediscrud/service/ProductService.class
+com/example/rediscrud/controller/ProductController.class
+com/example/rediscrud/RedisCrudApplication.class
